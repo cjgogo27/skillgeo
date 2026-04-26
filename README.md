@@ -1,8 +1,4 @@
-# skillgeo key code snapshot
 
-- Source project: /data/alice/cjtest/NIPS/geoskill
-- This folder contains key files with comments removed for review.
-- Generated automatically on 2026-03-26.
 
 ## Included files
 - scripts/run_experiment.py
